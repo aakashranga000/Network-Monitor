@@ -1,0 +1,27 @@
+<resources>
+    <item name="connection_title" type="id" />
+    <item name="protection_status" type="id" />
+    <item name="five_g_switch" type="id" />
+    <item name="allow_wifi_switch" type="id" />
+    <item name="phone_permission_button" type="id" />
+    <item name="open_hotspot_controls" type="id" />
+    <item name="hotspot_mode_off" type="id" />
+    <item name="hotspot_mode_limit" type="id" />
+    <item name="hotspot_rate" type="id" />
+    <item name="hotspot_start_button" type="id" />
+    <item name="hotspot_status" type="id" />
+    <item name="hotspot_credentials" type="id" />
+    <item name="hotspot_name" type="id" />
+    <item name="hotspot_password" type="id" />
+    <item name="hotspot_rate_lower" type="id" />
+    <item name="hotspot_upload_rate" type="id" />
+    <item name="hotspot_budget" type="id" />
+    <item name="hotspot_budget_action" type="id" />
+    <item name="hotspot_usage" type="id" />
+    <item name="hotspot_qr" type="id" />
+    <item name="hotspot_copy_proxy" type="id" />
+    <item name="recovery_delay" type="id" />
+    <item name="open_history" type="id" />
+    <item name="history_entries" type="id" />
+    <item name="add_protection_tile" type="id" />
+</resources>
